@@ -5,6 +5,6 @@
 
 #Demo Videos
 
-Flood App Intro Video - https://youtu.be/TEDo1-1Nu-E
+Flood App Introduction Video - https://youtu.be/TEDo1-1Nu-E
 
 Flood App Technical Video - https://youtu.be/ZB52NgCQonc
