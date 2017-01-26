@@ -1,5 +1,5 @@
 # Overview
-The app is built in android platform that will guide users to the nearest safest area based on land elevation.
+The "Flood Escape Guidance App" is built using android platform that will guide users to the nearest safest area based on land elevation.
 
 # Architectural Flow Diagram on How it is Developed
 
